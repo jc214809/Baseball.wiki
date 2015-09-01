@@ -3,3 +3,4 @@ http://jsfiddle.net/ProLoser/tDDZs/
 
 Auto refresh 
 http://jsfiddle.net/cXX2S/27/
+(NEW)http://jsfiddle.net/cXX2S/28/

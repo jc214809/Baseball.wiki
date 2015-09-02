@@ -8,3 +8,7 @@ http://jsfiddle.net/cXX2S/27/
 
 (Original)
 http://jsfiddle.net/jwcarroll/cXX2S/
+
+
+HTML SNIPITS 
+https://objectpartners.com/2013/08/13/angular-js-create-reusable-html-widgets-with-directives/
